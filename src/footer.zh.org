@@ -20,7 +20,7 @@
 |  15 | [[./build_it/renan_letter.html][读报任少卿书-司马迁作史记的心境]]                 |
 |  16 | [[./build_it/boyi_record.html][读伯夷列傳第一-儻所謂天道，是邪非邪？]]            |
 |  17 | [[./build_it/shiji_zixu.html][读太史公自序--什么是中国的责任]]                  |
-|  18 | [[./build_it/shiji_wutaibo.html][读吴太伯世家--道德与成败]]                       |
+|  18 | [[./build_it/shiji_wutaibo.zh.html][读吴太伯世家--道德与成败]]                       |
 |  19 | [[./build_it/shiji_wudi.zh.html][讀五帝本紀-好學深思,心知其意]]                    |
 |  20 | [[./share_it/recent_reading7.zh.html][分享最近阅读的书籍清单(七)]]                     |
 |  21 | [[./build_it/shiji_qingshihuang.zh.html][读秦始皇本纪(一)-历史文献中的真实秦始皇]]          |
