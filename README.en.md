@@ -48,5 +48,5 @@ If you think it's helpful for you, please consider paying a cup of coffee for me
 
 ## License
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a> <a href="https://notbyai.fyi" target="_blank" rel="noopener noreferrer"><img src="https://notbyai.fyi/img/written-by-human-not-by-ai-white.svg" alt="Written by Human, Not by AI" width="97" height="31" style="border-width:0" /></a>
 
