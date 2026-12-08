@@ -12,3 +12,17 @@ plugins:
   - jekyll-remote-theme
   # - jekyll-org
 google_analytics: UA-150406661-2
+
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - "*.org"
+  - "**/*.org"
