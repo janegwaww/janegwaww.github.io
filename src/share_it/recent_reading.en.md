@@ -136,17 +136,6 @@ Records of the Grand Historian
 </div>
 
 
-# Related Contents
-
-1.  [Share a List of Recently Reading Books(Season 1)](https://tiglapiles.github.io/article/src/share_it/recent_reading.html)
-2.  [Share a List of Recently Reading Books(Season 2)](https://tiglapiles.github.io/article/src/share_it/recent_reading2.zh.html)
-3.  [The Article Address](https://tiglapiles.github.io/article/src/share_it/recent_reading3.zh.html)
-4.  View My [github](https://github.com/tiglapiles/article) For More
-5.  Sponsor My [Games](https://itch.io/profile/tiglapiles)
-6.  [Community Address](https://www.v2ex.com/t/805027)
-7.  Email: tiglapiles@gmail.com
-
-
 # Footnotes
 
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> <https://book.douban.com/subject/1477390/>

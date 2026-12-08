@@ -157,9 +157,6 @@ Joplin is an open source note-taking app. Capture your thoughts and securely acc
 
 ** 各笔记软件收费信息
 
-* 写在最后
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] with Emacs [[https://orgmode.org/][org-mode]]

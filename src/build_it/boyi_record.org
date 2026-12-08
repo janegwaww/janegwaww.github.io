@@ -121,9 +121,6 @@
 
 圣人也是人，他们能做到的，我想太多数人也能做到，只是想不想的问题。就像顔渊说的：“舜何，人也，予何，人也，有為者亦若是”[fn:2]，大家都是人，就看你想成为什么样的人。
 
-* 写在后面
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] https://ctext.org/shiji/bo-yi-lie-zhuan/zh

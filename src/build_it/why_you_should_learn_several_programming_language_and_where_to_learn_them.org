@@ -132,9 +132,6 @@
 
 虽然学习不同的编程语言是明显有好处，但重要的是要知道自己的定位及清楚界限。不要以为可以成为每种语言的专家，这是人类不可能做到的！成为一种语言的专家，并与另一种语言建立良好的熟悉度是一个很好的起点。这将大大简化后续的学习路径。
 
-* 写在后面
-#+include: "../footer.zh.org"
-
 * Footnotes
 [fn:2] [[https://hackernoon.com/the-more-the-better-why-you-should-learn-several-programming-languages-id1935wa][Why you should learn several programming languages]]
 

@@ -307,9 +307,6 @@
 
 做事情只求结果而不顾手段，可能对你来说结果是好的，但是不择手段，没有道德最后的后果未必很好。
 
-* 写在后面
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] https://ctext.org/shiji/wu-tai-bo-shi-jia/zh

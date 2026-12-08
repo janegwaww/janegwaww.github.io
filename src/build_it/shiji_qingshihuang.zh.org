@@ -284,10 +284,6 @@
 
 不管您有任何想法，意见或建议，都可以到这里[[https://github.com/janegwaww/janegwaww.github.io/issues][github issues]]评论，点击链接新建issues即可。
 
-* 写在后面
-
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] https://ctext.org/shiji/qin-shi-huang-ben-ji/zh

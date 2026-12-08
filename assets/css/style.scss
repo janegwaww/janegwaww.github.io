@@ -34,3 +34,30 @@ header ul a:focus-visible {
   outline-offset: 2px;
 }
 
+.post-footer {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid #ccc;
+}
+
+.post-footer td:first-child,
+.post-footer th:first-child {
+  width: 3em;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.post-footer a[aria-current="page"] {
+  font-weight: 700;
+  color: #222;
+}
+
+.post-footer-links {
+  margin: 16px 0 0;
+  padding-left: 20px;
+}
+
+.post-footer-links li {
+  margin: 4px 0;
+}
+

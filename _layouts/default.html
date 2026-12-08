@@ -46,6 +46,10 @@
         <section>
 
         {{ content }}
+        {% assign path_prefix = page.path | slice: 0, 4 %}
+        {% if path_prefix == "src/" %}
+          {% include post-footer.html %}
+        {% endif %}
 
         </section>
       </main>

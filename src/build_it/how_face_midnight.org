@@ -74,9 +74,6 @@
 
    最后：rip
 
-* 写在后面
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] [[https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8_(%E8%AD%89%E9%87%8B%E6%9C%AC)][大学维基百科]]

@@ -53,9 +53,6 @@
    Records of the Grand Historian
    #+END_CENTER
 
-* Related Contents
-#+include: "../footer.en.org"
-
 * Footnotes
 
 [fn:20] https://book.douban.com/subject/1077847/

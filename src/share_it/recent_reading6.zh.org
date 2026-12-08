@@ -171,9 +171,6 @@ Lambda演算法：它的语法和语义
 - [[file:recent_reading4.zh.org::*分享最近阅读的书籍清单(四)][分享最近阅读的书籍清单(四)]]
 - [[file:recent_reading5.zh.org][分享最近阅读的书籍清单(五)]]
 
-* 写在后面
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] https://www.amazon.com/Building-Browser-Extensions-Create-Firefox/dp/148428724X

@@ -25,9 +25,6 @@
 
 ** Learn C++[fn:11]
 
-* Related Contents
-#+include: "../footer.en.org"
-
 * Footnotes
 
 [fn:11] https://book.douban.com/subject/1232201/

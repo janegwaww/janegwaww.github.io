@@ -90,9 +90,6 @@ javascript中可以这样声明一个函数：
     add2(int) //=> 3
     #+END_SRC
 
-* 写在后面
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] https://en.wikipedia.org/wiki/Functional_programming

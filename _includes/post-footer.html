@@ -1,0 +1,47 @@
+{% assign is_en = false %}
+{% if page.path contains '.en.' %}
+  {% assign is_en = true %}
+{% endif %}
+
+{% if is_en %}
+  {% assign articles = site.data.articles.en %}
+{% else %}
+  {% assign articles = site.data.articles.zh %}
+{% endif %}
+
+<nav class="post-footer" aria-label="{% if is_en %}Related articles{% else %}文章列表{% endif %}">
+  <h2>{% if is_en %}Related Contents{% else %}写在后面{% endif %}</h2>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">NO.</th>
+        <th scope="col">{% if is_en %}Article{% else %}Content{% endif %}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for article in articles %}
+      <tr>
+        <td>{{ forloop.index }}</td>
+        <td>
+          <a href="{{ article.url | relative_url }}"{% if page.url == article.url %} aria-current="page"{% endif %}>{{ article.title }}</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <ul class="post-footer-links">
+    {% if is_en %}
+      <li>View my <a href="{{ site.github.repository_url }}">GitHub</a> for more</li>
+      <li>Sponsor my <a href="https://paypal.me/janegwaww">works</a></li>
+      <li><a href="https://v2ex.com/member/mascteen/topics">Community updates</a></li>
+      <li>Email: <a href="mailto:tiglapiles@gmail.com">tiglapiles@gmail.com</a></li>
+      <li><a href="{{ '/README.en.html' | relative_url }}">Home Page</a></li>
+    {% else %}
+      <li>如果喜欢该文章欢迎 Star 我的 <a href="{{ site.github.repository_url }}">GitHub</a></li>
+      <li><a href="https://paypal.me/janegwaww">捐助</a>我的创作</li>
+      <li><a href="https://v2ex.com/member/mascteen/topics">我的社区更新地址</a></li>
+      <li>Email: <a href="mailto:tiglapiles@gmail.com">tiglapiles@gmail.com</a></li>
+      <li><a href="{{ '/' | relative_url }}">Home Page</a></li>
+    {% endif %}
+  </ul>
+</nav>

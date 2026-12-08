@@ -225,9 +225,6 @@
 - [[file:shiji_wutaibo.zh.org][读吴太伯世家–道德与成败]]
 - [[file:boyi_record.org][读伯夷列傳第一-儻所謂天道，是邪非邪？]]
 
-* 寫在後面
-#+include: "../footer.zh.org"
-
 * Footnotes
 
 [fn:1] https://ctext.org/shiji/wu-di-ben-ji/zh
