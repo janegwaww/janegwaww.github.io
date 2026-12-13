@@ -86,7 +86,7 @@
 -   Email: [tiglapiles@gmail.com](mailto:tiglapiles@gmail.com)
 -   GitHub: [@JaneGwaww](https://github.com/janegwaww)
 -   Projects:
-    -   FleetMarks: [Chrome Web Store](https://chrome.google.com/webstore/detail/fleetmarks/fjbndejcdmoakifmbilbjnnooiamophd?hl=en)/[Github](https://github.com/janegwaww/fleetmarks-official/releases)
+    -   FleetMarks: [www.janegwaww.com/fleetmarks-official](https://www.janegwaww.com/fleetmarks-official/)
     -   JaneGwaww: [My Blog APP](https://github.com/janegwaww/janegwaww.github.io/releases)
     -   火曰炎上: [物联网监控APP](https://github.com/janegwaww/janegwaww.github.io/releases)
 
