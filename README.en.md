@@ -34,7 +34,6 @@ Better Reading Experience([EN](https://www.janegwaww.com/README.en.html)/[中文
 -   Web: [www.janegwaww.com](https://www.janegwaww.com/)
 -   Email: [tiglapiles@gmail.com](mailto:tiglapiles@gmail.com)
 -   GitHub: [@JaneGwaww](https://github.com/janegwaww)
--   Podcast: [English Learning Mine](https://podcast.janegwaww.com/)
 -   Projects:
     -   FleetMarks: [www.janegwaww.com/fleetmarks-official](https://www.janegwaww.com/fleetmarks-official/)
 

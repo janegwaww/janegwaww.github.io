@@ -30,7 +30,6 @@ Better Reading Experience([[https://www.janegwaww.com/README.en.html][EN]]/[[htt
 - Web: [[https://www.janegwaww.com/][www.janegwaww.com]]
 - Email: [[mailto:tiglapiles@gmail.com][tiglapiles@gmail.com]]
 - GitHub: [[https://github.com/janegwaww][@JaneGwaww]]
-- Podcast: [[https://podcast.janegwaww.com/][English Learning Mine]]
 - Projects:
   - FleetMarks: [[https://www.janegwaww.com/fleetmarks-official/][www.janegwaww.com/fleetmarks-official]]
 
